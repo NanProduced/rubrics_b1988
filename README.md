@@ -36,6 +36,11 @@ Binary puzzles are logic puzzles played on a square grid where each cell must be
 
 ## Key Classes
 
+### BinaryPuzzleApp
+
+- Swing GUI entry point with a menu bar for difficulty and size selection
+- Displays the puzzle grid, solve action, and "generate another puzzle" flow
+
 ### BinaryPuzzle
 
 - Core puzzle model with grid representation
@@ -76,6 +81,13 @@ Binary puzzles are logic puzzles played on a square grid where each cell must be
    ```bash
    mvn test
    ```
+
+## Example Usage
+
+1. Launch the app with `java -cp target/classes com.example.binarypuzzle.BinaryPuzzleApp` or `mvn exec:java`.
+2. Use the welcome screen buttons or the "Difficulty" menu to generate a puzzle.
+3. Set the next puzzle size from the "Size" menu (default is 10x10).
+4. Click "Solve Puzzle" to reveal the solution, then use "Generate Another Puzzle" for a new game.
 
 ## Example Output
 
