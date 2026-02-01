@@ -36,6 +36,18 @@ Binary puzzles are logic puzzles played on a square grid where each cell must be
 
 ## Key Classes
 
+### BinaryPuzzleApp
+
+- **Swing GUI application** for the Binary Puzzle Factory
+- **Menu bar** with Difficulty and Size menus
+- **Difficulty menu**: Easy, Medium, Hard, and Random (random valid empty cell ratio) options
+- **Size menu**: Valid puzzle sizes from 4x4 to 18x18 (default 10x10)
+- **Welcome screen**: Displays "Welcome to the Binary Puzzle Factory!" with puzzle generation buttons
+- **Puzzle display**: Shows generated puzzles with size and empty cell count
+- **Solve button**: Displays the solved version of the current puzzle
+- **Generate Another Puzzle button**: Opens a dialog to select difficulty for new puzzle generation
+- **Back to Welcome button**: Returns to the welcome screen
+
 ### BinaryPuzzle
 
 - Core puzzle model with grid representation
@@ -76,6 +88,40 @@ Binary puzzles are logic puzzles played on a square grid where each cell must be
    ```bash
    mvn test
    ```
+
+## Example Usage
+
+When you launch the application, you will see a welcome screen with the message "Welcome to the Binary Puzzle Factory!" and four buttons for generating puzzles of different difficulties:
+
+- **Easy Puzzle**: Generates a puzzle with 30% empty cells
+- **Medium Puzzle**: Generates a puzzle with 50% empty cells
+- **Hard Puzzle**: Generates a puzzle with 70% empty cells
+- **Random Puzzle**: Generates a puzzle with a random valid empty cell ratio
+
+After clicking any of these buttons, the application will generate a puzzle of the selected difficulty and display it in the puzzle view. The puzzle display shows:
+- The puzzle size (default 10x10)
+- The number of empty cells
+- The puzzle grid with borders
+
+### Menu Bar
+
+The application features a menu bar with two menus:
+
+**Difficulty Menu**: Allows you to generate puzzles with different difficulty levels (Easy, Medium, Hard, Random) from anywhere in the application.
+
+**Size Menu**: Allows you to select the puzzle size for the next generated puzzle. Valid sizes are 4x4, 6x6, 8x8, 10x10, 12x12, 14x14, 16x16, and 18x18. The default size is 10x10.
+
+### Puzzle Controls
+
+Once a puzzle is displayed, you have three options:
+
+1. **Solve Puzzle**: Click this button to see the solved version of the current puzzle
+2. **Generate Another Puzzle**: Click this button to open a dialog where you can select the difficulty for a new puzzle
+3. **Back to Welcome**: Click this button to return to the welcome screen
+
+### Already Solved Puzzles
+
+If a generated puzzle is already solved (has no empty cells), the application will display a message "This puzzle was already solved!" along with the solved puzzle. You can then use the "Generate Another Puzzle" button to create a new puzzle.
 
 ## Example Output
 
