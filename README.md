@@ -36,6 +36,15 @@ Binary puzzles are logic puzzles played on a square grid where each cell must be
 
 ## Key Classes
 
+### BinaryPuzzleApp
+
+- Main application entry point with Swing GUI
+- Menu bar with "Difficulty" and "Size" menus
+- Welcome screen with difficulty buttons
+- Puzzle display with solve and generate new puzzle buttons
+- Supports puzzle sizes 4x4 to 18x18 (even sizes only)
+- Default size is 10x10
+
 ### BinaryPuzzle
 
 - Core puzzle model with grid representation
@@ -77,29 +86,30 @@ Binary puzzles are logic puzzles played on a square grid where each cell must be
    mvn test
    ```
 
-## Example Output
+## Example Usage
 
-```plaintext
-Empty 6x6 Binary Puzzle:
-+-----------+
-|· · · · · ·|
-|· · · · · ·|
-|· · · · · ·|
-|· · · · · ·|
-|· · · · · ·|
-|· · · · · ·|
-+-----------+
+The application provides an interactive GUI for generating and solving binary puzzles.
 
-Partially filled 6x6 Binary Puzzle:
-+-----------+
-|1 · 0 · 1 ·|
-|· 0 · 1 · 0|
-|0 · 1 · 0 ·|
-|· 1 · 0 · 1|
-|1 · 0 · 1 ·|
-|· 0 · 1 · 0|
-+-----------+
-```
+### GUI Controls
+
+**Menu Options:**
+- **Difficulty Menu**: Select Easy (30% empty), Medium (50% empty), Hard (70% empty), or Random difficulty
+- **Size Menu**: Choose puzzle sizes from 4x4 to 18x18 (even sizes only). Default is 10x10
+
+**Welcome Screen:**
+Upon launching, the application displays "Welcome to the Binary Puzzle Factory!" with four buttons:
+- Generate Easy Puzzle
+- Generate Medium Puzzle
+- Generate Hard Puzzle
+- Generate Random Difficulty Puzzle
+
+**Puzzle Screen:**
+After generating a puzzle:
+- View the puzzle grid with empty cells shown as dots (.)
+- Click **Solve** to see the completed puzzle solution
+- Click **Generate New Puzzle** to return to the welcome screen
+
+If a generated puzzle is already complete, it will be displayed in solved state immediately.
 
 ## Testing
 
